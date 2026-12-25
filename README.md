@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ronak-portfolio-brown.vercel.app)
-[![Resume](https://img.shields.io/badge/Resume_PDF-C8755A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ronak-portfolio-brown.vercel.app/ronak-yadav-resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume_PDF-C8755A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ronak-portfolio-brown.vercel.app/Ronak-Yadav-Resume.pdf)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/roonakyadav)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronak-yadav-330a0937a/)
 
@@ -63,7 +63,7 @@ A high-performance personal portfolio built with **React 18**, **TypeScript**, a
 ```text
 portfolio/
 ├── public/
-│   ├── ronak-yadav-resume.pdf        # Canonical resume PDF
+│   ├── Ronak-Yadav-Resume.pdf        # Canonical resume PDF
 │   ├── preview.png                   # OpenGraph social preview card (1200x630)
 │   ├── favicon.svg                   # Monochromatic geometric 'R' favicon
 │   ├── concord_portfolio_visual.png  # Project visual assets
@@ -126,15 +126,15 @@ Executes the Vitest test suite covering profile statistics, form validations, an
 npm run build
 ```
 
-Generates optimized, production-ready static assets in `dist/`, including `dist/ronak-yadav-resume.pdf`.
+Generates optimized, production-ready static assets in `dist/`, including `dist/Ronak-Yadav-Resume.pdf`.
 
 ---
 
 ## 📄 Resume
 
 The latest resume is served natively at:
-- Local / Staged: [`public/ronak-yadav-resume.pdf`](public/ronak-yadav-resume.pdf)
-- Production: [https://ronak-portfolio-brown.vercel.app/ronak-yadav-resume.pdf](https://ronak-portfolio-brown.vercel.app/ronak-yadav-resume.pdf)
+- Local / Staged: [`public/Ronak-Yadav-Resume.pdf`](public/Ronak-Yadav-Resume.pdf)
+- Production: [https://ronak-portfolio-brown.vercel.app/Ronak-Yadav-Resume.pdf](https://ronak-portfolio-brown.vercel.app/Ronak-Yadav-Resume.pdf)
 
 ---
 

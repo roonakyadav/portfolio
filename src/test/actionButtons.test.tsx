@@ -10,7 +10,7 @@ describe('ActionButtons', () => {
     expect(resumeLinks.length).toBeGreaterThan(0);
 
     const resumeLink = resumeLinks[0];
-    expect(resumeLink).toHaveAttribute('href', '/ronak-yadav-resume.pdf');
+    expect(resumeLink).toHaveAttribute('href', '/Ronak-Yadav-Resume.pdf');
     expect(resumeLink).toHaveAttribute('target', '_blank');
     expect(resumeLink).toHaveAttribute('rel', 'noopener noreferrer');
     expect(resumeLink).not.toHaveAttribute('download');
